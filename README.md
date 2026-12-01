@@ -1,6 +1,10 @@
 # Cybersecurity-portfolio
 My cybersecurity learning journey, TryHackMe labs, and hands-on security projects.
 
+## SOC Labs
+
+- [Junior Security Analyst Intro](21-Junior-Security-Analyst-Intro/README.md). Completed a simulated Tier 1 SOC shift covering alert monitoring and initial investigation.
+
 ## Featured labs for SOC analyst roles
 
 - [Windows Basics](09-Windows-Basics/README.md) — Ran a custom antivirus scan, investigated an EICAR test-file alert, and confirmed quarantine.
