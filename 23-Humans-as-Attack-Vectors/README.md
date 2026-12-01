@@ -15,4 +15,9 @@ Identify threats targeting people in two simulated scenarios and determine how t
 
 TryHackMe’s browser-based lab interface for the scenario exercises.
 
+## Skills Gained
+
+- Recognizing cyber threats targeting people in simulated scenarios.
+- Evaluating how SOC analysts detect and mitigate these threats.
+
 [View the TryHackMe room](https://tryhackme.com/room/humansattackvectors)
