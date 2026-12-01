@@ -5,6 +5,7 @@ My cybersecurity learning journey, TryHackMe labs, and hands-on security project
 
 - [Junior Security Analyst Intro](21-Junior-Security-Analyst-Intro/README.md). Completed a simulated Tier 1 SOC shift covering alert monitoring and initial investigation.
 - [SOC Role in Blue Team](22-SOC-Role-in-Blue-Team/README.md). Explored where the SOC fits within the blue team and how analysts progress from Tier 1.
+- [Humans as Attack Vectors](23-Humans-as-Attack-Vectors/README.md). Studied how the SOC detects and mitigates attacks targeting people.
 
 ## Featured labs for SOC analyst roles
 
