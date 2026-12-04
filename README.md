@@ -8,6 +8,7 @@ My cybersecurity learning journey, TryHackMe labs, and hands-on security project
 - [Humans as Attack Vectors](23-Humans-as-Attack-Vectors/README.md). Studied how the SOC detects and mitigates attacks targeting people.
 - [Systems as Attack Vectors](24-Systems-as-Attack-Vectors/README.md). Assessed vulnerabilities and misconfigurations in simulated SOC scenarios.
 - [SOC L1 Alert Triage](25-SOC-L1-Alert-Triage/README.md). Reviewed and classified alerts in the TryHackMe SIEM dashboard.
+- [SOC L1 Alert Reporting](26-SOC-L1-Alert-Reporting/README.md). Wrote case reports and practiced escalating high-risk alerts.
 
 ## Featured labs for SOC analyst roles
 
