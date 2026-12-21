@@ -11,6 +11,7 @@ My cybersecurity learning journey, TryHackMe labs, and hands-on security project
 - [SOC L1 Alert Reporting](26-SOC-L1-Alert-Reporting/README.md). Wrote case reports and practiced escalating high-risk alerts.
 - [Alert Triage With Splunk](27-Alert-Triage-With-Splunk/README.md). Investigated three simulated security alerts using Splunk.
 - [Detection and Analysis](28-Detection-and-Analysis/README.md). Investigated a simulated account compromise and assessed its scope using Splunk.
+- [Introduction to EDR](30-Introduction-to-EDR/README.md). Triaged endpoint detections in the TryHackMe EDR dashboard.
 
 ## Featured labs for SOC analyst roles
 
