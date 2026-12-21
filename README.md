@@ -9,7 +9,7 @@ This portfolio documents my hands-on training in authorized, simulated environme
 ## Certifications and training achievements
 
 - CompTIA Security+ (professional certification)
-- TryHackMe Defensive Toolsmith (earned training badge, recognizing study of core SOC detection tools)
+- [TryHackMe Defensive Toolsmith](https://tryhackme.com/?badge=secureit.protech:defensive-toolsmith) (earned training badge, recognizing study of core SOC detection tools)
 
 ## Featured SOC investigations
 
