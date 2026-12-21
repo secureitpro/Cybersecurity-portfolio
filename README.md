@@ -6,6 +6,11 @@ I am a CompTIA Security+ certified cybersecurity professional with over seven ye
 
 This portfolio documents my hands-on training in authorized, simulated environments. The projects demonstrate how I investigate alerts, correlate evidence, classify incidents, and communicate findings. They are separate from my professional work.
 
+## Certifications and training achievements
+
+- CompTIA Security+ (professional certification)
+- TryHackMe Defensive Toolsmith (earned training badge, recognizing study of core SOC detection tools)
+
 ## Featured SOC investigations
 
 Start with these completed projects.
@@ -14,6 +19,7 @@ Start with these completed projects.
 | --- | --- | --- |
 | [Account compromise investigation](28-Detection-and-Analysis/README.md) | Splunk and lab log events | Confirmed a simulated account compromise, traced initial access, and assessed incident scope. |
 | [Three security alert investigations](27-Alert-Triage-With-Splunk/README.md) | Splunk Web | Investigated suspected Linux brute-force activity, Windows persistence, and web shell activity. Correlated events into timelines. |
+| [EDR alert triage](30-Introduction-to-EDR/README.md) | Simulated EDR dashboard | Reviewed medium- and high-severity detections, process activity, and affected endpoints. |
 | [Incident reporting and escalation](26-SOC-L1-Alert-Reporting/README.md) | TryHackMe SOC dashboard | Wrote case reports, summarized evidence, and justified escalation decisions. |
 | [SOC alert triage](25-SOC-L1-Alert-Triage/README.md) | TryHackMe SIEM dashboard | Prioritized alerts, distinguished true and false positives, and documented decisions. |
 | [Splunk search and analysis](29-Splunk-Exploring-SPL/README.md) | Splunk Search & Reporting, SPL | Filtered events, summarized patterns, and identified anomalies for investigation. |
@@ -21,7 +27,7 @@ Start with these completed projects.
 
 ## Professional background and technical skills
 
-The following skills come from my professional background and resume. The project links above identify the tools demonstrated in this repository.
+The following skills reflect my professional background and resume. Resume-listed tools are not claims of production experience with every platform. The lab entries identify simulated practice separately.
 
 | Area | Skills |
 | --- | --- |
@@ -30,7 +36,8 @@ The following skills come from my professional background and resume. The projec
 | Network protocols | TCP/IP, DNS, DHCP, HTTP, IPsec |
 | Security assessment | Nessus, Nmap, Burp Suite, Scapy |
 | Scripting and queries | Python, PowerShell, Bash, SQL |
-| Lab SIEM experience | Splunk, Search Processing Language (SPL) |
+| Lab SIEM experience | Splunk, SPL, Elasticsearch, Logstash, Kibana, Kibana Query Language (KQL) |
+| Lab endpoint investigation | Simulated EDR dashboard and Windows Security |
 | Incident response | Investigation, risk assessment, mitigation recommendations, technical reporting |
 
 ## Completed project index
@@ -47,9 +54,13 @@ The following skills come from my professional background and resume. The projec
 - [Alert Triage With Splunk](27-Alert-Triage-With-Splunk/README.md)
 - [Detection and Analysis](28-Detection-and-Analysis/README.md)
 - [Splunk: Exploring SPL](29-Splunk-Exploring-SPL/README.md)
+- [Introduction to SIEM](31-Introduction-to-SIEM/README.md)
+- [Splunk: The Basics](32-Splunk-The-Basics/README.md)
+- [Investigating with ELK](33-Investigating-with-ELK/README.md)
 
 ### Endpoint, systems and identity security
 
+- [Introduction to EDR](30-Introduction-to-EDR/README.md)
 - [Operating Systems Introduction](08-Operating-Systems-Introduction/README.md)
 - [Windows Basics](09-Windows-Basics/README.md)
 - [Linux CLI Basics](10-Linux-CLI-Basics/README.md)
@@ -76,11 +87,11 @@ The following skills come from my professional background and resume. The projec
 - [JavaScript: Simple Demo](16-JavaScript-Simple-Demo/README.md)
 - [Database SQL Basics](17-Database-SQL-Basics/README.md)
 
-## Next investigations
+## Planned investigations
 
 These are planned portfolio additions, not completed projects or claims of production experience.
 
-1. EDR process-tree investigation: collect endpoint evidence, assess suspicious execution, and recommend containment.
+1. Advanced EDR case study: document a process tree, timeline, supporting evidence, and containment recommendations.
 2. Threat intelligence and IOC enrichment: assess IP, domain, and hash reputation using approved lab indicators.
 3. Windows event log and network forensics: correlate host events with packet captures.
 4. QRadar offense investigation and SIEM detection engineering: document queries, rule logic, and validation results.
