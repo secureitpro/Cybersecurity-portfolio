@@ -1,7 +1,7 @@
 # Investigating with ELK
 
 Platform: TryHackMe  
-Status: Completion not verified
+Status: Completed
 
 ## Problem Addressed
 

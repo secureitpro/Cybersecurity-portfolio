@@ -1,7 +1,7 @@
 # Splunk: The Basics
 
 Platform: TryHackMe  
-Status: Completion not verified
+Status: Completed
 
 ## Problem Addressed
 

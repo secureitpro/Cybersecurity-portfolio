@@ -1,7 +1,7 @@
 # Introduction to SIEM
 
 Platform: TryHackMe  
-Status: Completion not verified
+Status: Completed
 
 ## Problem Addressed
 
