@@ -32,6 +32,7 @@ My cybersecurity learning journey, TryHackMe labs, and hands-on security project
 - [Operating Systems Introduction](08-Operating-Systems-Introduction/README.md)
 - [Windows Basics](09-Windows-Basics/README.md)
 - [Linux CLI Basics](10-Linux-CLI-Basics/README.md)
+- [Linux Fundamentals Part 1](43-Linux-Fundamentals-Part-1/README.md)
 - [Windows CLI Basics](11-Windows-CLI-Basics/README.md)
 - [Operating System Security](12-Operating-System-Security/README.md)
 - [Data Representation](13-Data-Representation/README.md)
