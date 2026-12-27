@@ -44,6 +44,7 @@ The following skills reflect my professional background and resume. Resume-liste
 
 ### Security operations and incident response
 
+- [Snow Trail](44-Snow-Trail/README.md). Traced evidence to devices in a simulated office intrusion.
 - [Defensive Security Intro](02-Defensive-Security-Intro/README.md)
 - [Junior Security Analyst Intro](21-Junior-Security-Analyst-Intro/README.md)
 - [SOC Role in Blue Team](22-SOC-Role-in-Blue-Team/README.md)
